@@ -41,6 +41,7 @@ No nvim, `<leader>` é a barra de espaço.
 | `espaço ff` / `fg` / `fb` | arquivos / buscar texto / buffers |
 | `espaço e` | árvore de arquivos |
 | `gd` / `K` | definição / documentação |
+| `espaço r` | substituir a palavra ou seleção no arquivo (pede confirmação) |
 | `espaço gr` / `gt` / `gb` | `go run` / `go test` / `go build` |
 | `cmd+d` / `cmd+shift+d` | dividir o terminal ao lado / embaixo |
 | `ctrl+b` e seta | trocar de painel |
