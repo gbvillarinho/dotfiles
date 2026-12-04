@@ -1,0 +1,33 @@
+theme = "Cursor Dark"
+background = #141414
+macos-titlebar-style = transparent
+adjust-cell-height = 15%
+
+# Janela e Transparência
+window-padding-x = 10
+window-padding-y = 10
+
+# Fonte (Nome exato da sua lista)
+font-family = "Iosevka"
+font-size = 20
+
+# >>> tmux (abas quadradas)
+# No Linux, "cmd" é a tecla Super.
+# O PATH extra faz o tmux ser encontrado no macOS (Homebrew) e no Linux.
+command = /bin/sh -c 'PATH="$PATH:/opt/homebrew/bin:/usr/local/bin:/home/linuxbrew/.linuxbrew/bin" exec tmux new-session -A -s main'
+keybind = cmd+t=text:\x02c
+keybind = cmd+w=text:\x02x
+keybind = cmd+d=text:\x02%
+keybind = cmd+shift+d=text:\x02"
+keybind = cmd+shift+]=text:\x02n
+keybind = cmd+shift+[=text:\x02p
+keybind = cmd+1=text:\x021
+keybind = cmd+2=text:\x022
+keybind = cmd+3=text:\x023
+keybind = cmd+4=text:\x024
+keybind = cmd+5=text:\x025
+keybind = cmd+6=text:\x026
+keybind = cmd+7=text:\x027
+keybind = cmd+8=text:\x028
+keybind = cmd+9=text:\x029
+# <<< tmux
